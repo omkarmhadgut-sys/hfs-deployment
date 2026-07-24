@@ -1,0 +1,13 @@
+.env
+node_modules
+database
+
+ 
+logs
+*.log
+*.log
+*logs
+/backend/logs
+/Backend/logs
+
+npm-cache

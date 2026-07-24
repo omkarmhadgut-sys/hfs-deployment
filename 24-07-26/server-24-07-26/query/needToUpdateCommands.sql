@@ -1,0 +1,4 @@
+ALTER TABLE [dbo].[Users]
+ADD [password] NVARCHAR(255) NULL;
+
+---- $2a$10$nMgLoidGRR80PjEQd2CYHuydpiQE2NPPzMUqGZAgZtiU3QeN3jTEy
